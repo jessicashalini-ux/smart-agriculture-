@@ -1,0 +1,13 @@
+# Smart Agriculture & Crop Yield Intelligence Dashboard
+# Pinned production dependencies (verified on Python 3.12)
+
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+plotly==7.2.0
+folium==1.0.0
+requests==2.34.2
+scikit-learn==1.9.1
+scipy==1.18.1
+statsmodels==0.15.0
+pytest==9.2.0

@@ -1,0 +1,23 @@
+# Smart Agriculture & Crop Yield Intelligence Dashboard
+# Streamlit theme and server configuration
+
+[theme]
+base = "light"
+primaryColor = "#2E7D32"
+backgroundColor = "#F5F7F4"
+secondaryBackgroundColor = "#EBF1E9"
+textColor = "#1A241C"
+font = "sans serif"
+
+[server]
+headless = true
+enableCORS = true
+enableXsrfProtection = true
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = false
+toolbarMode = "minimal"
